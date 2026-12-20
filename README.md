@@ -21,7 +21,7 @@ if u run the code: utils::unzip(file_, list=TRUE)
 u will see: "_rels\\.rels", But the readxl package expects "_rels/.rels "
 
 
-So, this code basically attempts to change the underlying names of the files in a way that readxl package of R can read.
+So, the code in "Repair_BioRad_xlsx_files.R" basically attempts to change the underlying names of the files in a way that readxl package of R can read.
 Once that is done, the file gets loaded in R easily (using the readxl package) and is ready for downstream processing and plotting.
 
 
